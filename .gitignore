@@ -10,8 +10,13 @@ dhcp_server
 *.o
 *.obj
 
-# Configuratiile locale VS Code
+# Configuratiile locale ale editorului
 .vscode/
 
 # Fisiere de lease generate
 *.leases
+
+# Baza de date SQLite (si fisierele ei temporare in modul WAL)
+*.db
+*.db-wal
+*.db-shm
